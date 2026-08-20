@@ -1,0 +1,14 @@
+BEGIN 
+
+    INPUT enter_pin 
+
+       IF entered_pin = true  THEN
+          DISPLAY "PIN Correct!"
+
+	 ELSE
+	  DISPLAY "INCORRECT PIN! TRY AGAIN."
+
+       ENDIF
+END
+
+
